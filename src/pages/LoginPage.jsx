@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Shield, Lock } from 'lucide-react';
 import LoginForm from '../components/auth/LoginForm';
-import { useAuth } from '../context/authcontext';
+import { useAuth } from '../context/AuthContext';
 
 const LoginPage = () => {
   const { isAuthenticated } = useAuth();

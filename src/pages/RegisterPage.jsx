@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Sparkles, Shield, Zap, PiggyBank } from 'lucide-react';
 import RegisterForm from '../components/auth/RegisterForm';
-import { useAuth } from '../context/authcontext';
+import { useAuth } from '../context/AuthContext';
 import MultiStepRegisterForm from '../components/auth/MultiStepRegisterForm';
 
 const RegisterPage = () => {
